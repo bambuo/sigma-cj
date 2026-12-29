@@ -1,0 +1,18 @@
+[package]
+  cjc-version = "1.2.1"
+  name = "sigmaCj"
+  organization = ""
+  description = "ETH up/down prediction with hand-written GBDT (XGBoost style)"
+  version = "1.0.0"
+  target-dir = ""
+  script-dir = ""
+  output-type = "executable"
+  compile-option = ""
+  override-compile-option = ""
+  link-option = "-rpath /Users/biuware/.local/lib/darwin_aarch64_cjnative/dynamic/stdx -rpath /Users/biuware/Library/Cangjie/1.2.1/runtime/lib/darwin_aarch64_cjnative"
+  package-configuration = {}
+
+[dependencies]
+
+[target.aarch64-apple-darwin.bin-dependencies]
+  path-option = ["/Users/biuware/.local/lib/darwin_aarch64_cjnative/dynamic/stdx"]

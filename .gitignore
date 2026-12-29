@@ -1,0 +1,8 @@
+target/
+.venv/
+# 数据与模型可由脚本重新拉取/训练，不入库
+data/*.csv
+data/vol_model.txt
+data/vol_model.onnx
+data/onnx_check.txt
+*.log
